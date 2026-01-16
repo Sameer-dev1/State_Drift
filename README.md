@@ -69,3 +69,19 @@ Used as a coarse proxy for reasoning activity, not reasoning correctness.
 ## Contributing
 
 Issues and pull requests are welcome, particularly extensions to new environments, task structures, or model variants.
+
+## Citation
+
+If you reproduce this experiment, please use the following citation:
+
+```bibtex
+@article{202601.0910,
+  doi = {10.20944/preprints202601.0910.v1},
+  url = {https://doi.org/10.20944/preprints202601.0910.v1},
+  year = 2026,
+  month = {January},
+  publisher = {Preprints},
+  author = {Singh, Sameer Kumar},
+  title = {State Drift in Language-Conditioned Autonomous Agents: A Failure Mode of Long-Horizon Reasoning},
+  journal = {Preprints}
+}
